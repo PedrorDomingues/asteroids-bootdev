@@ -1,10 +1,14 @@
-# Python-generated files
+# Arquivos gerados pelo logger (evita logs gigantes no GitHub)
+game_state.jsonl
+game_events.jsonl
+
+# Python e Cache
 __pycache__/
 *.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
 
-# Virtual environments
-.venv
+# Ambiente Virtual (criado pelo uv)
+.venv/
+.python-version
+
+# IDE e Configurações locais
+.vscode/
